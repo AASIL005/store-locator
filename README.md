@@ -1,4 +1,4 @@
-# Beyoung Store Locator (Demonstration)
+# Store Locator 
 
 A Node.js and Express.js store locator prototype that helps users find nearby stores using location-based search and geographical distance calculation.
 
@@ -51,4 +51,4 @@ src/server.js Express server and API routes
 tests/        Jest and Supertest tests
 ```
 
-**Note:** This is an independent demonstration, not an official Beyoung application. Store details are fictional placeholders, and coordinates are approximate city-center locations used for distance ranking. They are not verified storefront locations.
+**Note:** This is an independent demonstration, not an official Beyoung application or any other. Store details are fictional placeholders, and coordinates are approximate city-center locations used for distance ranking. They are not verified storefront locations.
